@@ -1,4 +1,7 @@
 # delta-influence
+
+![teaser]([https://example.com/cat.jpg](https://andyonwaves.top/images/del-inf-teaser.png))
+
 This repository contains code implementation for the paper: 
 
 ***Delta-Influence: Unlearning Poisons via Influence Functions***
