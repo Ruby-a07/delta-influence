@@ -1,6 +1,6 @@
 # delta-influence
 
-![teaser]([https://example.com/cat.jpg](https://andyonwaves.top/images/del-inf-teaser.png))
+![teaser](https://andyonwaves.top/images/del-inf-teaser.png)
 
 This repository contains code implementation for the paper: 
 
